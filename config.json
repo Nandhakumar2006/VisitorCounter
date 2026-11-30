@@ -1,0 +1,15 @@
+{
+  "num_threads": 4,
+  "detection_frame_skip": 4,
+  "det_input_size": 480,
+  "det_conf": 0.4,
+  "min_face_px": 32,
+  "track_max_age_s": 1.0,
+  "exit_grace_s": 2.0,
+  "registration_min_quality": 0.25,
+  "match_threshold": 0.4,
+  "models": {
+    "detector": "models/yolov8n-face.onnx",
+    "recognizer": "models/w600k_mbf.onnx"
+  }
+}
